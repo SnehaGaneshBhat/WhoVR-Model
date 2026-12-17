@@ -3,6 +3,7 @@
 }
 
 .done-button {
+  position: absolute;
   background-color: #4caf50;
   color: white;
   left: 2100px;

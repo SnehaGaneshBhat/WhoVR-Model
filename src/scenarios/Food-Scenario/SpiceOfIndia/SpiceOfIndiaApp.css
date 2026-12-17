@@ -36,28 +36,28 @@
 
 /* Palette positions + widths (keep your values) */
 .food-app .turmeric {
-  top: 920px;
-  left: 125px;
-  width: 200px;
+  top: 540px;
+  left: 105px;
+  width: 100px;
 }
 .food-app .ghee {
-  top: 930px;
-  left: 450px;
-  width: 200px;
+  top: 540px;
+  left: 250px;
+  width: 100px;
 }
 .food-app .rasam {
-  top: 930px;
-  left: 1500px;
-  width: 190px;
+  top: 540px;
+  left: 850px;
+  width: 130px;
 }
 .food-app .rice {
-  top: 650px;
-  left: 670px;
-  width: 270px;
+  top: 380px;
+  left: 580px;
+  width: 180px;
 }
 .food-app .idly {
-  top: 620px;
-  left: 1270px;
+  top: 320px;
+  left: 700px;
   width: 300px;
 }
 .food-app .onion {
@@ -67,37 +67,37 @@
 }
 
 .food-app .vada {
-  top: 630px;
-  left: 70px;
-  width: 250px;
+  top: 380px;
+  left: 30px;
+  width: 150px;
 }
 .food-app .mirchi_bajji {
-  top: 630px;
-  left: 350px;
-  width: 300px;
+  top: 350px;
+  left: 150px;
+  width: 280px;
 }
 .food-app .pickle {
-  top: 890px;
-  left: 1800px;
-  width: 250px;
+  top: 540px;
+  left: 1100px;
+  width: 200px;
 }
 .food-app .gajar_halwa {
-  top: 630px;
-  left: 1000px;
-  width: 250px;
+  top: 370px;
+  left: 950px;
+  width: 180px;
 }
 .food-app .kesari_bath {
-  top: 630px;
-  left: 1900px;
-  width: 300px;
+  top: 370px;
+  left: 1130px;
+  width: 200px;
 }
 
 /* Banana leaf placement */
 .food-app .leaf-drop {
   position: absolute;
-  top: 900px;
-  left: 750px;
-  width: 750px;
+  top: 600px;
+  left: 400px;
+  width: 450px;
   cursor: pointer;
   z-index: 10;
 }

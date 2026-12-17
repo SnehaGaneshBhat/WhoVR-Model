@@ -1,17 +1,17 @@
 .scoreboard {
   position: absolute;
   top: 250px;
-  left: 900px;
+  left: 600px;
   background: white;
   padding: 10px;
   border-radius: 8px;
   font-weight: bold;
 }
 
-.done-button {
+.station .done-button {
   position: absolute;
   top: 30px;
-  left: 92%;
+  left: 90%;
   transform: translateX(-50%);
   background-color: #4caf50;
   color: white;
@@ -21,10 +21,10 @@
   cursor: pointer;
 }
 
-.new-simulation-button {
+.station .new-simulation-button {
   position: absolute;
-  top: 100px;
-  left: 102%;
+  top: 20px;
+  left: 90%;
   transform: translateX(-50%);
   background-color: #dd1717;
   color: white;

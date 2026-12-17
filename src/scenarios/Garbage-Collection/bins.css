@@ -5,15 +5,15 @@
 }
 
 .dry-bin {
-  left: 5%;
-  bottom: 50px;
-  width: 350px;
+  left: 10%;
+  bottom: 40px;
+  width: 250px;
 }
 
 .wet-bin {
-  left: 17%;
-  bottom: 170px;
-  width: 300px;
+  left: 20%;
+  bottom: 100px;
+  width: 250px;
 }
 
 .station {

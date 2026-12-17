@@ -40,7 +40,7 @@ export default function TempleApp() {
   const [trigunaStatus, setTrigunaStatus] = useState<TrigunaStatus>("idle");
   const [trigunaError, setTrigunaError] = useState<string | undefined>(undefined);
 
-  // ✅ Instantiate WalletScenario scorer once
+  //  Instantiate WalletScenario scorer once
   const walletScorer = new WalletScenario();
   const recorder = useSessionRecorder();
 
@@ -166,6 +166,7 @@ export default function TempleApp() {
         />
       ) : (
         <div
+          className="temple-main-scene"
           style={{
             ...appContainerStyle,
             backgroundImage: `url(${templeBg})`,

@@ -6,7 +6,7 @@
 
 /* Individual positioning */
 .banana {
-  top: 640px;
+  top: 600px;
   left: 1000px;
   width: 150px;
 }
@@ -18,37 +18,37 @@
 }
 
 .wrapper {
-  top: 900px;
+  top: 450px;
   left: 400px;
   width: 280px;
 }
 
 .paper {
-  top: 900px;
-  left: 50px;
+  top: 500px;
+  left: -30px;
   width: 200px;
 }
 
 .leaves {
-  top: 900px;
+  top: 500px;
   left: 800px;
-  width: 200px;
+  width: 100px;
 }
 
 .bottles {
-  top: 750px;
-  left: 750px;
-  width: 130px;
+  top: 400px;
+  left: 650px;
+  width: 80px;
 }
 
 .pizza {
-  top: 800px;
-  left: 1500px;
-  width: 150px;
+  top: 450px;
+  left: 1000px;
+  width: 100px;
 }
 
 .coconut {
-  top: 950px;
-  left: 1400px;
-  width: 150px;
+  top: 550px;
+  left: 1200px;
+  width: 90px;
 }
